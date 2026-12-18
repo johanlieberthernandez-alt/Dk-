@@ -1,139 +1,72 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#090910">
+  <meta name="theme-color" content="#090b12">
   <title>DK Streaming</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="./style.css">
 </head>
 <body>
-
   <header class="topbar">
-    <div class="logo">DK<span>+</span></div>
-    <button class="profile-button" id="profileTop">●</button>
+    <a class="brand" href="#">DK <span>STREAMING</span></a>
+    <nav>
+      <button class="nav-btn active" data-category="Todos">Inicio</button>
+      <button class="nav-btn" data-category="Película">Películas</button>
+      <button class="nav-btn" data-category="Serie">Series</button>
+      <button class="nav-btn" data-category="Anime">Anime</button>
+      <button class="nav-btn" id="favoritesBtn">Mis favoritos</button>
+    </nav>
+    <input id="searchInput" type="search" placeholder="Buscar..." aria-label="Buscar">
   </header>
 
   <main>
-    <section id="homePage" class="page active">
-      <div class="welcome">
-        <p class="eyebrow">BIENVENIDO A</p>
-        <h1>DK <span>STREAMING</span></h1>
-        <p class="muted">Tu entretenimiento, en un solo lugar.</p>
+    <section class="hero">
+      <div>
+        <p class="eyebrow">TU ENTRETENIMIENTO COMIENZA AQUÍ</p>
+        <h1>Descubre algo <span>nuevo</span>.</h1>
+        <p class="hero-copy">Películas, series y anime en un solo lugar.</p>
+        <a class="hero-link" href="#catalogo">Explorar catálogo</a>
       </div>
+    </section>
 
-      <div class="hero">
-        <div class="hero-content">
-          <span class="tag">DK STREAMING</span>
-          <h2>Descubre algo nuevo</h2>
-          <p>Explora películas, series y anime desde DK.</p>
-          <button class="primary-btn" id="exploreBtn">Explorar ahora</button>
-        </div>
-      </div>
-
+    <section class="section">
       <div class="section-heading">
-        <h2>Explorar categorías</h2>
+        <div><p class="eyebrow">DK STREAMING</p><h2 id="sectionTitle">Catálogo</h2></div>
+        <span id="resultCount" class="muted"></span>
       </div>
-      <div class="category-grid">
-        <button class="category" data-page="discoverPage">🎬<span>Películas</span></button>
-        <button class="category" data-page="discoverPage">📺<span>Series</span></button>
-        <button class="category" data-page="discoverPage">🎌<span>Anime</span></button>
-        <button class="category" data-page="tvPage">📡<span>En vivo</span></button>
-      </div>
-
-      <div class="section-heading">
-        <h2>Destacados</h2>
-        <span class="muted small">Contenido de muestra</span>
-      </div>
-      <div class="content-grid" id="homeCatalog"></div>
-
-      <div class="section-heading">
-        <h2>Continuar viendo</h2>
-      </div>
-      <div class="empty-state">
-        <span>▶</span>
-        <p>Aquí aparecerá tu contenido cuando comiences a verlo.</p>
-      </div>
-    </section>
-
-    <section id="discoverPage" class="page">
-      <h1>Descubrir</h1>
-      <p class="muted">Encuentra tu próximo entretenimiento.</p>
-      <div class="search-box">
-        <span>⌕</span>
-        <input id="searchInput" type="search" placeholder="Buscar contenido...">
-      </div>
-      <div class="filter-row">
-        <button class="filter active" data-filter="Todos">Todos</button>
-        <button class="filter" data-filter="Película">Películas</button>
-        <button class="filter" data-filter="Serie">Series</button>
-        <button class="filter" data-filter="Anime">Anime</button>
-      </div>
-      <div class="content-grid" id="discoverCatalog"></div>
-    </section>
-
-    <section id="tvPage" class="page">
-      <h1>Televisión</h1>
-      <p class="muted">Tu espacio de contenido en vivo.</p>
-      <div class="empty-state large">
-        <span>📡</span>
-        <h2>TV en DK</h2>
-        <p>Los canales aparecerán cuando configuremos fuentes de transmisión autorizadas.</p>
-      </div>
-    </section>
-
-    <section id="favoritesPage" class="page">
-      <h1>Mis favoritos</h1>
-      <p class="muted">Tu colección personal.</p>
-      <div class="content-grid" id="favoritesCatalog"></div>
-      <p class="muted" id="noFavorites">Todavía no tienes favoritos guardados.</p>
-    </section>
-
-    <section id="profilePage" class="page">
-      <h1>Mi perfil</h1>
-      <div class="profile-card">
-        <div class="avatar">DK</div>
-        <h2>Usuario DK</h2>
-        <p id="userEmail" class="muted">Conectando con Google...</p>
-        <span id="cloudStatus" class="status">Conectando a la nube...</span>
-      </div>
-      <div class="settings-list">
-        <div>☁️ <span>Sincronización en la nube</span></div>
-        <div>❤️ <span>Mis favoritos</span></div>
-        <div>🛡️ <span>Privacidad y seguridad</span></div>
-        <div>ℹ️ <span>DK Streaming · Versión 1.0</span></div>
+      <div id="catalog" class="catalog" aria-live="polite">
+        <p class="muted">Cargando catálogo...</p>
       </div>
     </section>
   </main>
 
-  <nav class="bottom-nav">
-    <button class="nav-item active" data-page="homePage"><span>⌂</span>Inicio</button>
-    <button class="nav-item" data-page="discoverPage"><span>⌕</span>Descubrir</button>
-    <button class="nav-item" data-page="tvPage"><span>▣</span>TV</button>
-    <button class="nav-item" data-page="favoritesPage"><span>♡</span>Favoritos</button>
-    <button class="nav-item" data-page="profilePage"><span>◉</span>Perfil</button>
-  </nav>
-
-  <div class="modal hidden" id="detailModal">
-    <div class="modal-card">
-      <button class="close-btn" id="closeModal">✕</button>
-      <div class="detail-art" id="detailArt"></div>
-      <div class="detail-body">
-        <span class="tag" id="detailType"></span>
+  <div id="detailsModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="detailTitle">
+    <div class="modal-panel">
+      <button id="closeModal" class="close" aria-label="Cerrar">×</button>
+      <img id="detailPoster" class="detail-poster" alt="">
+      <div class="detail-content">
+        <p id="detailMeta" class="eyebrow"></p>
         <h2 id="detailTitle"></h2>
-        <p id="detailDescription" class="muted"></p>
-        <button class="primary-btn full" id="favoriteBtn">♡ Añadir a favoritos</button>
-        <p class="server-note">La reproducción se habilitará al conectar fuentes de video autorizadas.</p>
+        <p id="detailSynopsis"></p>
+        <div class="detail-actions">
+          <button id="playBtn" class="primary-btn">Reproducir</button>
+          <button id="favoriteBtn" class="secondary-btn">☆ Favorito</button>
+        </div>
       </div>
     </div>
   </div>
 
-  <div id="toast" class="toast"></div>
+  <div id="playerModal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Reproductor">
+    <div class="player-panel">
+      <button id="closePlayer" class="close" aria-label="Cerrar">×</button>
+      <h2 id="playerTitle">Reproduciendo</h2>
+      <video id="videoPlayer" controls playsinline></video>
+      <p id="playerNote" class="muted"></p>
+    </div>
+  </div>
 
-  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
-  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
-  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
-  <script src="app.js"></script>
+  <footer><p>DK Streaming · Catálogo de demostración</p></footer>
+  <script src="./app.js"></script>
 </body>
 </html>
