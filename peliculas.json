@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "titulo": "Aventura de prueba 1",
+    "genero": "Aventura",
+    "tipo": "Película",
+    "anio": 2024,
+    "portada": "https://placehold.co/400x600/19152d/ffffff?text=DK+Demo+1",
+    "sinopsis": "Registro de demostración para probar el catálogo y la ficha de contenido.",
+    "video": "https://download.blender.org/peach/bigbuckbunny_movies/BigBuckBunny_320x180.mp4",
+    "fuente": "Video de muestra de Blender",
+    "esDemo": true
+  },
+  {
+    "id": 2,
+    "titulo": "Misterio de prueba 2",
+    "genero": "Misterio",
+    "tipo": "Película",
+    "anio": 2023,
+    "portada": "https://placehold.co/400x600/19152d/ffffff?text=DK+Demo+2",
+    "sinopsis": "Contenido ficticio para comprobar la búsqueda y las categorías.",
+    "video": "https://download.blender.org/peach/bigbuckbunny_movies/BigBuckBunny_320x180.mp4",
+    "fuente": "Video de muestra de Blender",
+    "esDemo": true
+  },
+  {
+    "id": 3,
+    "titulo": "Acción de prueba 3",
+    "genero": "Acción",
+    "tipo": "Película",
+    "anio": 2022,
+    "portada": "https://placehold.co/400x600/19152d/ffffff?text=DK+Demo+3",
+    "sinopsis": "Ficha de prueba. No representa una película comercial real.",
+    "video": "https://download.blender.org/peach/bigbuckbunny_movies/BigBuckBunny_320x180.mp4",
+    "fuente": "Video de muestra de Blender",
+    "esDemo": true
+  },
+  {
+    "id": 4,
+    "titulo": "Comedia de prueba 4",
+    "genero": "Comedia",
+    "tipo": "Serie",
+    "anio": 2024,
+    "portada": "https://placehold.co/400x600/19152d/ffffff?text=DK+Demo+4",
+    "sinopsis": "Registro ficticio para probar el filtro de series.",
+    "video": "https://download.blender.org/peach/bigbuckbunny_movies/BigBuckBunny_320x180.mp4",
+    "fuente": "Video de muestra de Blender",
+    "esDemo": true
+  },
+  {
+    "id": 5,
+    "titulo": "Drama de prueba 5",
+    "genero": "Drama",
+    "tipo": "Serie",
+    "anio": 2021,
+    "portada": "https://placehold.co/400x600/19152d/ffffff?text=DK+Demo+5",
+    "sinopsis": "Ficha de demostración para el catálogo.",
+    "video": "https://download.blender.org/peach/bigbuckbunny_movies/BigBuckBunny_320x180.mp4",
+    "fuente": "Video de muestra de Blender",
+    "esDemo": true
+  },
+  {
+    "id": 6,
+    "titulo": "Anime de prueba 6",
+    "genero": "Fantasía",
+    "tipo": "Anime",
+    "anio": 2024,
+    "portada": "https://placehold.co/400x600/19152d/ffffff?text=DK+Demo+6",
+    "sinopsis": "Registro ficticio para comprobar la categoría anime.",
+    "video": "https://download.blender.org/peach/bigbuckbunny_movies/BigBuckBunny_320x180.mp4",
+    "fuente": "Video de muestra de Blender",
+    "esDemo": true
+  },
+  {
+    "id": 7,
+    "titulo": "Anime de prueba 7",
+    "genero": "Acción",
+    "tipo": "Anime",
+    "anio": 2023,
+    "portada": "https://placehold.co/400x600/19152d/ffffff?text=DK+Demo+7",
+    "sinopsis": "Contenido de prueba; no es un episodio de anime real.",
+    "video": "https://download.blender.org/peach/bigbuckbunny_movies/BigBuckBunny_320x180.mp4",
+    "fuente": "Video de muestra de Blender",
+    "esDemo": true
+  },
+  {
+    "id": 8,
+    "titulo": "Ciencia ficción de prueba 8",
+    "genero": "Ciencia ficción",
+    "tipo": "Película",
+    "anio": 2020,
+    "portada": "https://placehold.co/400x600/19152d/ffffff?text=DK+Demo+8",
+    "sinopsis": "Ficha ficticia para probar la vista de detalles.",
+    "video": "https://download.blender.org/peach/bigbuckbunny_movies/BigBuckBunny_320x180.mp4",
+    "fuente": "Video de muestra de Blender",
+    "esDemo": true
+  },
+  {
+    "id": 9,
+    "titulo": "Aventura de prueba 9",
+    "genero": "Aventura",
+    "tipo": "Serie",
+    "anio": 2022,
+    "portada": "https://placehold.co/400x600/19152d/ffffff?text=DK+Demo+9",
+    "sinopsis": "Registro de demostración para probar filtros.",
+    "video": "https://download.blender.org/peach/bigbuckbunny_movies/BigBuckBunny_320x180.mp4",
+    "fuente": "Video de muestra de Blender",
+    "esDemo": true
+  },
+  {
+    "id": 10,
+    "titulo": "Anime de prueba 10",
+    "genero": "Fantasía",
+    "tipo": "Anime",
+    "anio": 2025,
+    "portada": "https://placehold.co/400x600/19152d/ffffff?text=DK+Demo+10",
+    "sinopsis": "Ficha ficticia para probar el catálogo y el reproductor.",
+    "video": "https://download.blender.org/peach/bigbuckbunny_movies/BigBuckBunny_320x180.mp4",
+    "fuente": "Video de muestra de Blender",
+    "esDemo": true
+  }
+]
